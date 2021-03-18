@@ -1,4 +1,3 @@
-### Collections
 ![Collections](https://github.com/neon-age/Smart-Hierarchy/blob/master/.github/images/Collections.png)
 
 `GameObject / Create Collection`
