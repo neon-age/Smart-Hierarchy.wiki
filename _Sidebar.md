@@ -1,7 +1,7 @@
 [Home](../)
 
 #### Items
-- Icons
+- [Icons](Icons)
   - Types Priotity
 - [Collections](Collections)
 
