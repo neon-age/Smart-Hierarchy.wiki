@@ -10,7 +10,8 @@
 - [Activation Toggle](Activation-Toggle)
 
 #### Commands
-- Custom Paste / Duplicate
+- [Custom Paste / Duplicate](Custom-Paste---Duplicate)
+  - [Auto Paste as Child](Custom-Paste---Duplicate)
 
 #### Previews
 - Hover Preview
