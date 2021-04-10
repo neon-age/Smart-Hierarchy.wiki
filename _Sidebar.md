@@ -2,7 +2,7 @@
 
 #### Items
 - [Icons](Icons)
-  - Types Priotity
+  - [Types Priotity](https://github.com/neon-age/Smart-Hierarchy/wiki/Icons#types-priority)
 - [Collections](Collections)
 
 #### Controls
