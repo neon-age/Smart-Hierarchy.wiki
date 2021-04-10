@@ -2,7 +2,7 @@
 
 This feature lets you (de)activate game-objects while keeping your selection.
 
-### Swiping 
+### Activation Swiping 
 
 ![Activation Swiping](https://i.imgur.com/wzSsNOb.gif)
 
