@@ -11,7 +11,7 @@
 
 #### Commands
 - [Custom Paste / Duplicate](Custom-Paste---Duplicate)
-  - [Auto Paste as Child](Custom-Paste---Duplicate)
+  - [Auto Paste as Child](https://github.com/neon-age/Smart-Hierarchy/wiki/Custom-Paste---Duplicate#preferences)
 
 #### Previews
 - Hover Preview
