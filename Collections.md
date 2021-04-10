@@ -8,6 +8,9 @@ Unlike game-object parent, it does not affect runtime transform hierarchy.
 [Best Practices: Transforms Optimization](https://unity.com/ru/how-to/best-practices-performance-optimization-unity#transforms) \
 [Best Practices: Optimizing the Hierarchy](https://blogs.unity3d.com/ru/2017/06/29/best-practices-from-the-spotlight-team-optimizing-the-hierarchy/)
 
+### Color Tags
+Click on collection icon to bring up popup with color bar.
+
 ### Stripping
 Children are detached during build process or while entering playmode.\
 Because of that, scene hierarchy will be flattered at runtime.
