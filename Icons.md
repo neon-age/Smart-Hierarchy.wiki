@@ -7,5 +7,7 @@ Most important icons are shown to help you orientate visually.
 ![Types Priority](https://i.imgur.com/RDGNhGH.png)\
 `Preferences > Workflow > Smart Hierarchy`
 
-Prioritized type will be shown as a game-object icon.\
-"Ignored / Hidden" types would not be shown.
+Prioritized component icon will be shown instead of game-object icon.\
+Types that are listed there would be prefered over any unlisted type.
+
+"Ignored / Hidden" types would be skipped.
