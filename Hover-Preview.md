@@ -1,4 +1,3 @@
-### Hover Preview 
 `Experimental` `Disabled by default`
 
 
