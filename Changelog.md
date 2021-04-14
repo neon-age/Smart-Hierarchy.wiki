@@ -2,10 +2,6 @@
 - Toolbars API
 - Components Toolbar
 
-## [0.5.5] - Unreleased
-- Compact Settings / Filtering Menu
-- Hiding Scene Visibility columns
-
 ## [0.5.0] - Unreleased
 Branch: #view-items-refactoring
 ### What to expect?
@@ -16,6 +12,10 @@ Branch: #view-items-refactoring
 #### Minor
 - Headers / separators
 - Middle-click expanding
+
+## [0.4.0] - Unreleased
+- Compact Settings / Filtering Menu
+- Hiding Scene Visibility columns
 
 ## [0.3.1] - 2021-04-10
 ### Added
