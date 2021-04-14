@@ -1,4 +1,5 @@
-[Home](../)
+[Home](../)\
+[Changelog](Changelog)
 
 #### Items
 - [Icons](Icons)
