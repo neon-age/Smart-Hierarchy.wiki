@@ -1,5 +1,5 @@
-[Home](https://github.com/neon-age/Smart-Hierarchy/wiki)\
-[Changelog](Changelog)
+[Home](https://github.com/neon-age/Smart-Hierarchy/wiki)
+• [Changelog](Changelog)
 
 #### Items
 - [Icons](Icons)
