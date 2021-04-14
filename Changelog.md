@@ -32,9 +32,10 @@ Branch: #view-items-refactoring
 ### Added
 - Collection "Keep Transform Hierarchy" option. 
   This will make collection act as a regular game-object, allowing you to add components on it.
-- Customizable Paste behaviour:
+- [Customizable Paste behaviour](Custom-Paste---Duplicate):
     - Place new game objects next to selection instead of the end of hierarchy.
-    - Auto Paste as Child when selection is expanded.
+    - Auto Paste as Child when selection is expanded.\
+      ![Custom Paste / Duplicate](https://i.imgur.com/HnSzQk6.gif)
 - Gizmo icon support.
 - Types Priority "Ignore" toggle.
 - Null components are now displayed with "Default Asset" icon.
