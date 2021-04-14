@@ -1,6 +1,6 @@
 Welcome to the Smart Hierarchy wiki!
 
-Here you can find list of all available features, links, documentation and tips.
+Here you can find all available features, links, documentation and tips.
 
 Checkout [Changelog](Changelog) and [Roadmap](../projects/1) for on-going changes.
 
