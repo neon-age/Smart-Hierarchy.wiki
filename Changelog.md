@@ -30,7 +30,7 @@ Branch: #view-items-refactoring
     
 ## [0.3.0] - 2021-03-09
 ### Added
-- Collection "Keep Transform Hierarchy" option. 
+- Collection "[Keep Transform Hierarchy](Collections#attaching-components)" option. 
   This will make collection act as a regular game-object, allowing you to add components on it.
 - [Customizable Paste behaviour](Custom-Paste---Duplicate):
     - Place new game objects next to selection instead of the end of hierarchy.
