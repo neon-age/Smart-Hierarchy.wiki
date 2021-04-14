@@ -1,5 +1,5 @@
-[Home](../)\
-[Changelog](Changelog)
+[🏡 Home](../)\
+[📝 Changelog](Changelog)
 
 #### Items
 - [Icons](Icons)
