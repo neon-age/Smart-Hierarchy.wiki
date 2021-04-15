@@ -16,6 +16,10 @@ Branch: #view-items-refactoring
 ## [0.4.0] - Unreleased
 - Compact Settings / Filtering Menu
 - Hiding Scene Visibility columns
+### Being Fixed
+- Custom icon now works on scenes.
+- Changed GUI order from `Original > After > *next frame* > Before` to  `Before > Original > After`.
+- Fixed top visible entry having default icon overlapping.
 
 ## [0.3.1] - 2021-04-10
 ### Added
