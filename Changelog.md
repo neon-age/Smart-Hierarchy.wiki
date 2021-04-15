@@ -16,10 +16,14 @@ Branch: #view-items-refactoring
 ## [0.4.0] - Unreleased
 - Compact Settings / Filtering Menu
 - Hiding Scene Visibility columns
+### Being Changed
+- First use of Harmony for GUI patching.
+- Changed GUI order from `Original > After > *next frame* > Before` to correct `Before > Original > After`.
 ### Being Fixed
 - Custom icon now works on scenes.
-- Changed GUI order from `Original > After > *next frame* > Before` to  `Before > Original > After`.
-- Fixed top visible entry having default icon overlapping.
+- Fixed top entry having default icon overlapping.
+- Fixed GUI not being injected after window re-docking/maximizing. [#26](../issues/28)
+- Fixed broken GUI with multiple hierarchy windows.
 
 ## [0.3.1] - 2021-04-10
 ### Added
