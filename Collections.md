@@ -13,9 +13,12 @@ Click on collection icon to bring up popup with color bar.
 
 ### Stripping
 Children are detached during build process or while entering playmode.\
-Because of that, scene hierarchy will be flattered at runtime.
+Because of that, scene hierarchy will be **flattened at runtime**.
 
-> There is an option in `Preferences` to keep collections in Editor playmode.
+> Note: There is an option in `Preferences` to keep collections in Playmode.
+
+**Important!** When collection is disabled and `Keep Transform Hierarchy` is unchecked — children would be **stripped** from build!
+
 
 ### Attaching Components
 Because collections are being stripped in build, attaching components is not allowed.\
