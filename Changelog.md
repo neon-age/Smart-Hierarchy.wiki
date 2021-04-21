@@ -30,11 +30,14 @@ Branch: #view-items-refactoring
 -  Activation Toggle [Swiping](https://github.com/neon-age/Smart-Hierarchy/wiki/Activation-Toggle).
 
     ![Activation Swiping](https://i.imgur.com/wzSsNOb.gif)
-    
+### Changed
+- When collection is disabled and 'Keep Transform' is unchecked — children would now be **stripped** from build!
 ### Fixed
+- Always strip collection component from build. [#29](../issues/28)
 - Collection Header injection now uses UIElements:
     - Transform is no longer hidden using hideFlags. [#28](../issues/28)
     - Fixed components dimming carry over to other game-objects.
+- Create parent collection when `Create Collection` target is collection.
     
 ## [0.3.0] - 2021-03-09
 ### Added
