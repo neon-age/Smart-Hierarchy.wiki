@@ -14,16 +14,19 @@ Branch: #view-items-refactoring
 - Middle-click expanding
 
 ## [0.4.0] - Unreleased
-- Compact Settings / Filtering Menu
+- Compact Settings / Tools Options Menu
 - Hiding Scene Visibility columns
 ### Being Changed
-- First use of Harmony for GUI patching.
-- Changed GUI order from `Original > After > *next frame* > Before` to correct `Before > Original > After`.
+- Rewriting GUI injection to **Harmony** patching. First use of this plugin.
+- Rename `ObjectPopupWindow` (used for in-window popups) to `PopupElement`.
+
 ### Being Fixed
+- Changed GUI order from `Original > After > *next frame* > Before` to correct `Before > Original > After`.
 - Custom icon now works on scenes.
-- Fixed top entry having default icon overlapping.
-- Fixed GUI not being injected after window re-docking/maximizing. [#26](../issues/28)
-- Fixed broken GUI with multiple hierarchy windows.
+- Fix top item having default icon overlapping.
+- Fix GUI not being injected after window re-docking/maximizing. [#26](../issues/28)
+- Fix broken GUI with multiple hierarchy windows.
+- Fix PopupElement being closed when focus was changes to it's own elements.
 
 ## [0.3.1] - 2021-04-10
 ### Added
