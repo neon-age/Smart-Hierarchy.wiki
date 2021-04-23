@@ -6,7 +6,7 @@
 Branch: #view-items-refactoring
 ### What to expect?
 ## Major Changes
-- Initial Public Customization API
+- Initial Customization API
 - Switch to Harmony for IMGUI patching
 - Complete Items Refactoring, GUI stacking / composition support
 #### Minor
