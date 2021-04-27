@@ -41,6 +41,7 @@ Branch: #view-items-refactoring
     - Transform is no longer hidden using hideFlags. [#28](../issues/28)
     - Fixed components dimming carry over to other game-objects.
 - Create parent collection when `Create Collection` target is collection.
+- Fixed numerous USS warnings on import. [#11](../issues/11)
     
 ## [0.3.0] - 2021-03-09
 ### Added
